@@ -1,0 +1,64 @@
+{
+    "hints": {
+        "Addtodo(string,string)string": {
+            "call_config": {
+                "no_op": "CALL"
+            }
+        }
+    },
+    "source": {
+        "approval": "I3ByYWdtYSB2ZXJzaW9uIDEwCiNwcmFnbWEgdHlwZXRyYWNrIGZhbHNlCgovLyBAYWxnb3JhbmRmb3VuZGF0aW9uL2FsZ29yYW5kLXR5cGVzY3JpcHQvYXJjNC9pbmRleC5kLnRzOjpDb250cmFjdC5hcHByb3ZhbFByb2dyYW0oKSAtPiB1aW50NjQ6Cm1haW46CiAgICBieXRlY2Jsb2NrICJ0b2RvbGlzdCIKICAgIHR4biBBcHBsaWNhdGlvbklECiAgICBibnogbWFpbl9hZnRlcl9pZl9lbHNlQDIKICAgIC8vIHNtYXJ0X2NvbnRyYWN0cy9leHBlbnNlX3RyYWNrZXIvY29udHJhY3QuYWxnby50czo1CiAgICAvLyBrZXk6ICJ0b2RvbGlzdCIsCiAgICBieXRlY18wIC8vICJ0b2RvbGlzdCIKICAgIC8vIHNtYXJ0X2NvbnRyYWN0cy9leHBlbnNlX3RyYWNrZXIvY29udHJhY3QuYWxnby50czo2CiAgICAvLyBpbml0aWFsVmFsdWUgOiAiICIKICAgIHB1c2hieXRlcyAiICIKICAgIC8vIHNtYXJ0X2NvbnRyYWN0cy9leHBlbnNlX3RyYWNrZXIvY29udHJhY3QuYWxnby50czo0LTcKICAgIC8vIHRvZG9saXN0ID0gR2xvYmFsU3RhdGU8c3RyaW5nPih7CiAgICAvLyAgICBrZXk6ICJ0b2RvbGlzdCIsCiAgICAvLyAgICBpbml0aWFsVmFsdWUgOiAiICIKICAgIC8vIH0pCiAgICBhcHBfZ2xvYmFsX3B1dAoKbWFpbl9hZnRlcl9pZl9lbHNlQDI6CiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6MwogICAgLy8gZXhwb3J0IGNsYXNzIEV4cGVuc2VUcmFja2VyIGV4dGVuZHMgQ29udHJhY3QgewogICAgdHhuIE51bUFwcEFyZ3MKICAgIGJ6IG1haW5fYmFyZV9yb3V0aW5nQDgKICAgIHB1c2hieXRlcyAweDA0MjMxY2Q0IC8vIG1ldGhvZCAiQWRkdG9kbyhzdHJpbmcsc3RyaW5nKXN0cmluZyIKICAgIHR4bmEgQXBwbGljYXRpb25BcmdzIDAKICAgIG1hdGNoIG1haW5fQWRkdG9kb19yb3V0ZUA1CgptYWluX2FmdGVyX2lmX2Vsc2VAMTI6CiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6MwogICAgLy8gZXhwb3J0IGNsYXNzIEV4cGVuc2VUcmFja2VyIGV4dGVuZHMgQ29udHJhY3QgewogICAgcHVzaGludCAwIC8vIDAKICAgIHJldHVybgoKbWFpbl9BZGR0b2RvX3JvdXRlQDU6CiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6OQogICAgLy8gQWRkdG9kbyh0aXRsZTpzdHJpbmcsIGRlc2NyaXB0aW9uOnN0cmluZyk6c3RyaW5nIHsKICAgIHR4biBPbkNvbXBsZXRpb24KICAgICEKICAgIGFzc2VydCAvLyBPbkNvbXBsZXRpb24gaXMgbm90IE5vT3AKICAgIHR4biBBcHBsaWNhdGlvbklECiAgICBhc3NlcnQgLy8gY2FuIG9ubHkgY2FsbCB3aGVuIG5vdCBjcmVhdGluZwogICAgLy8gc21hcnRfY29udHJhY3RzL2V4cGVuc2VfdHJhY2tlci9jb250cmFjdC5hbGdvLnRzOjMKICAgIC8vIGV4cG9ydCBjbGFzcyBFeHBlbnNlVHJhY2tlciBleHRlbmRzIENvbnRyYWN0IHsKICAgIHR4bmEgQXBwbGljYXRpb25BcmdzIDEKICAgIGV4dHJhY3QgMiAwCiAgICB0eG5hIEFwcGxpY2F0aW9uQXJncyAyCiAgICBleHRyYWN0IDIgMAogICAgLy8gc21hcnRfY29udHJhY3RzL2V4cGVuc2VfdHJhY2tlci9jb250cmFjdC5hbGdvLnRzOjkKICAgIC8vIEFkZHRvZG8odGl0bGU6c3RyaW5nLCBkZXNjcmlwdGlvbjpzdHJpbmcpOnN0cmluZyB7CiAgICBjYWxsc3ViIEFkZHRvZG8KICAgIGR1cAogICAgbGVuCiAgICBpdG9iCiAgICBleHRyYWN0IDYgMgogICAgc3dhcAogICAgY29uY2F0CiAgICBwdXNoYnl0ZXMgMHgxNTFmN2M3NQogICAgc3dhcAogICAgY29uY2F0CiAgICBsb2cKICAgIHB1c2hpbnQgMSAvLyAxCiAgICByZXR1cm4KCm1haW5fYmFyZV9yb3V0aW5nQDg6CiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6MwogICAgLy8gZXhwb3J0IGNsYXNzIEV4cGVuc2VUcmFja2VyIGV4dGVuZHMgQ29udHJhY3QgewogICAgdHhuIE9uQ29tcGxldGlvbgogICAgYm56IG1haW5fYWZ0ZXJfaWZfZWxzZUAxMgogICAgdHhuIEFwcGxpY2F0aW9uSUQKICAgICEKICAgIGFzc2VydCAvLyBjYW4gb25seSBjYWxsIHdoZW4gY3JlYXRpbmcKICAgIHB1c2hpbnQgMSAvLyAxCiAgICByZXR1cm4KCgovLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6OkV4cGVuc2VUcmFja2VyLkFkZHRvZG8odGl0bGU6IGJ5dGVzLCBkZXNjcmlwdGlvbjogYnl0ZXMpIC0+IGJ5dGVzOgpBZGR0b2RvOgogICAgLy8gc21hcnRfY29udHJhY3RzL2V4cGVuc2VfdHJhY2tlci9jb250cmFjdC5hbGdvLnRzOjkKICAgIC8vIEFkZHRvZG8odGl0bGU6c3RyaW5nLCBkZXNjcmlwdGlvbjpzdHJpbmcpOnN0cmluZyB7CiAgICBwcm90byAyIDEKICAgIC8vIHNtYXJ0X2NvbnRyYWN0cy9leHBlbnNlX3RyYWNrZXIvY29udHJhY3QuYWxnby50czoxMAogICAgLy8gdGhpcy50b2RvbGlzdC52YWx1ZSA9IHRpdGxlICsgIiIgKyAgZGVzY3JpcHRpb247CiAgICBmcmFtZV9kaWcgLTIKICAgIGZyYW1lX2RpZyAtMQogICAgY29uY2F0CiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6NQogICAgLy8ga2V5OiAidG9kb2xpc3QiLAogICAgYnl0ZWNfMCAvLyAidG9kb2xpc3QiCiAgICAvLyBzbWFydF9jb250cmFjdHMvZXhwZW5zZV90cmFja2VyL2NvbnRyYWN0LmFsZ28udHM6MTAKICAgIC8vIHRoaXMudG9kb2xpc3QudmFsdWUgPSB0aXRsZSArICIiICsgIGRlc2NyaXB0aW9uOwogICAgc3dhcAogICAgYXBwX2dsb2JhbF9wdXQKICAgIC8vIHNtYXJ0X2NvbnRyYWN0cy9leHBlbnNlX3RyYWNrZXIvY29udHJhY3QuYWxnby50czoxMQogICAgLy8gcmV0dXJuIHRpdGxlOwogICAgZnJhbWVfZGlnIC0yCiAgICByZXRzdWIK",
+        "clear": "I3ByYWdtYSB2ZXJzaW9uIDEwCiNwcmFnbWEgdHlwZXRyYWNrIGZhbHNlCgovLyBAYWxnb3JhbmRmb3VuZGF0aW9uL2FsZ29yYW5kLXR5cGVzY3JpcHQvYmFzZS1jb250cmFjdC5kLnRzOjpCYXNlQ29udHJhY3QuY2xlYXJTdGF0ZVByb2dyYW0oKSAtPiB1aW50NjQ6Cm1haW46CiAgICBwdXNoaW50IDEgLy8gMQogICAgcmV0dXJuCg=="
+    },
+    "state": {
+        "global": {
+            "num_byte_slices": 1,
+            "num_uints": 0
+        },
+        "local": {
+            "num_byte_slices": 0,
+            "num_uints": 0
+        }
+    },
+    "schema": {
+        "global": {
+            "declared": {
+                "todolist": {
+                    "type": "bytes",
+                    "key": "todolist"
+                }
+            },
+            "reserved": {}
+        },
+        "local": {
+            "declared": {},
+            "reserved": {}
+        }
+    },
+    "contract": {
+        "name": "ExpenseTracker",
+        "methods": [
+            {
+                "name": "Addtodo",
+                "args": [
+                    {
+                        "type": "string",
+                        "name": "title"
+                    },
+                    {
+                        "type": "string",
+                        "name": "description"
+                    }
+                ],
+                "readonly": false,
+                "returns": {
+                    "type": "string"
+                }
+            }
+        ],
+        "networks": {}
+    },
+    "bare_call_config": {
+        "no_op": "CREATE"
+    }
+}
